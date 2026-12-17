@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Parveen Nisha J | Portfolio</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d10;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+:root {
+    --teal: #20d5b5;
+    --grey: #a3b3ad;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #10191c;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: var(--teal);
+    font-size: 19px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--teal);
+}
+
+.menu {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HOME */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 10%;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.tag {
+    color: var(--teal);
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 65px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h1 span,
+section h2 span {
+    color: var(--teal);
+}
+
+.hero h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: var(--grey);
+    font-size: 14px;
+}
+
+.buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: var(--teal);
+    color: #071310;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--teal);
+    outline: 1px solid var(--teal);
+}
+
+.outline {
+    background: transparent;
+    color: var(--teal);
+    border: 1px solid var(--teal);
+}
+
+/* PROFILE PHOTO */
+
+.photo-box {
+    width: 340px;
+    height: 420px;
+    flex-shrink: 0;
+    border: 2px solid var(--teal);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #10191c;
+    box-shadow: 0 0 35px #20d5b533;
+}
+
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 85px 10%;
+}
+
+.label {
+    color: var(--teal);
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+section h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.box {
+    background: #10191c;
+    border: 1px solid #263d39;
+    border-radius: 10px;
+    padding: 30px;
+    color: var(--grey);
+}
+
+.box p {
+    margin-bottom: 15px;
+}
+
+.box h3 {
+    color: var(--teal);
+    margin-bottom: 10px;
+}
+
+/* SKILLS */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #10191c;
+    border: 1px solid #263d39;
+    padding: 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--teal);
+}
+
+.card h3 {
+    color: var(--teal);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--grey);
+    font-size: 13px;
+}
+
+.card small {
+    display: block;
+    margin-top: 15px;
+    color: var(--teal);
+}
+
+/* EXPERIENCE */
+
+.date {
+    color: var(--teal);
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+/* CONTACT */
+
+.contact-box {
+    text-align: center;
+}
+
+.contact-item {
+    display: block;
+    margin: 18px auto;
+    max-width: 420px;
+    padding: 15px;
+    border: 1px solid #28584f;
+    border-radius: 7px;
+    color: var(--teal);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    background: #15352f;
+}
+
+footer {
+    background: #10191c;
+    text-align: center;
+    padding: 25px;
+    color: var(--grey);
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+
+    .menu {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #10191c;
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .photo-box {
+        width: 270px;
+        height: 340px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 500px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">PARVEEN NISHA</div>
+
+    <button class="menu" aria-label="Open menu">☰</button>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="tag">B.TECH IT STUDENT · CHENNAI, INDIA</p>
+
+        <p>Hello, I'm</p>
+
+        <h1>Parveen Nisha <span>J.</span></h1>
+
+        <h2>Learning, building & exploring technology.</h2>
+
+        <p class="description">
+            I'm a third-year Information Technology student
+            interested in programming, web technologies and
+            data analytics. I enjoy learning new skills and
+            developing practical solutions.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#projects" class="btn">
+                Explore My Work ↗
+            </a>
+
+            <a href="#contact" class="btn outline">
+                Contact Me ↗
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="photo-box">
+    <img
+        src="./assets/profile-photo.webp"
+        alt="Parveen Nisha J"
+        onerror="this.alt='Profile photo not found';"
+    >
+</div>
+
+</div>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <p class="label">01 / ABOUT ME</p>
+
+    <h2>A little about <span>my journey.</span></h2>
+
+    <div class="box">
+
+        <p>
+            I'm a B.Tech Information Technology student at
+            <strong>St. Peter's College of Engineering and Technology, Chennai.</strong>
+        </p>
+
+        <p>
+            My learning journey includes programming,
+            web development fundamentals, databases
+            and data analytics.
+        </p>
+
+        <p>
+            During my internship at Greens Technologies,
+            I gained practical exposure to Microsoft Excel,
+            Power BI, data analysis and dashboard-based reporting.
+        </p>
+
+        <p>
+            I am interested in learning new technologies,
+            improving my technical skills and working
+            on real-world IT projects.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <p class="label">02 / WHAT I KNOW</p>
+
+    <h2>My Technical <span>Skills.</span></h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Java, Python, C</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Technologies</h3>
+            <p>HTML, CSS, JavaScript, PHP Basics</p>
+        </div>
+
+        <div class="card">
+            <h3>Database</h3>
+            <p>MySQL</p>
+        </div>
+
+        <div class="card">
+            <h3>Data Analytics</h3>
+            <p>Microsoft Excel, Power BI</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <p>VS Code, XAMPP, MS Office</p>
+        </div>
+
+        <div class="card">
+            <h3>Soft Skills</h3>
+            <p>Communication, Teamwork, Adaptability, Critical Thinking</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+
+    <p class="label">03 / EXPERIENCE</p>
+
+    <h2>My Internship <span>Journey.</span></h2>
+
+    <div class="box">
+
+        <p class="date">
+            17 MAY 2026 – 17 JUNE 2026
+        </p>
+
+        <h3>Data Analytics Intern</h3>
+
+        <p>Greens Technologies Global Private Limited</p>
+
+        <ul>
+            <li>Worked with Microsoft Excel and Power BI.</li>
+            <li>Gained practical exposure to data analysis.</li>
+            <li>Learned dashboard-based reporting.</li>
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+    <p class="label">04 / MY WORK</p>
+
+    <h2>My <span>Projects.</span></h2>
+
+    <div class="grid">
+
+        <div class="card">
+
+            <h3>September Month Volume Analysis Dashboard</h3>
+
+            <p>
+                Created a QC Variance Dashboard using Power BI
+                to display Total QC, Delivered Volume,
+                Backlog and Customer Count with manager,
+                region and process-wise analysis.
+            </p>
+
+            <small>Power BI · Data Analytics</small>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Smart Student Assistant</h3>
+
+            <p>
+                A student-focused project concept for
+                managing attendance, marks and reminders
+                in one place.
+            </p>
+
+            <small>Student App Concept</small>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Canteen Pre-Order App</h3>
+
+            <p>
+                An application concept designed to help
+                students order food in advance and
+                reduce waiting queues.
+            </p>
+
+            <small>Application Concept</small>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <p class="label">05 / EDUCATION</p>
+
+    <h2>Education <span>Details.</span></h2>
+
+    <div class="box">
+
+        <h3>B.Tech – Information Technology</h3>
+
+        <p>Third Year · Fifth Semester</p>
+
+        <p>
+            St. Peter's College of Engineering and Technology,
+            Chennai.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <p class="label">06 / GET IN TOUCH</p>
+
+    <h2>Let's <span>Connect.</span></h2>
+
+    <div class="box contact-box">
+
+        <p>Interested in connecting and exploring opportunities?</p>
+
+        <a href="mailto:YOUR_EMAIL_ADDRESS"
+           class="contact-item">
+           ✉ Email Me
+        </a>
+
+        <a href="https://www.linkedin.com/in/parveen-nisha-j-37b558417/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="contact-item">
+           ↗ Connect on LinkedIn
+        </a>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>© 2026 Parveen Nisha J. All Rights Reserved.</p>
+
+</footer>
+
+
+<script>
+
+const menuButton = document.querySelector(".menu");
+const navigation = document.querySelector("nav");
+
+menuButton.addEventListener("click", function() {
+
+    navigation.classList.toggle("open");
+
+});
+
+navigation.querySelectorAll("a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navigation.classList.remove("open");
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
